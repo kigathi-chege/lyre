@@ -37,7 +37,8 @@
     "laravel/framework": "^10.0 || ^11.0 || ^12.0 || ^13.0",
     "laravel/tinker": "^2.9 || ^3.0",
     "spatie/laravel-activitylog": "^4.8",
-    "spatie/laravel-permission": "^6.4"
+    "spatie/laravel-permission": "^6.4",
+    "valentin-morice/filament-json-column": "^4.0"
   },
   "extra": {
     "laravel": {
